@@ -26,6 +26,10 @@ jobs:
         distribution: 'oracle'
         java-version: '17'
 
+    - name: Setup cmake
+      uses: jwlawson/actions-setup-cmake@v2
+      with:
+        cmake-version: '4.4.1'
     
     - name: Set up keystore
       run: |
