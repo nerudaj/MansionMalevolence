@@ -48,7 +48,7 @@ If you need to reference certain CMake variable values in native code, add them 
 ### Dependencies
 
 * Visual Studio 2022 (v17.12+) with platform toolset v143
-* CMake v3.28.1+
+* CMake v4.4.1+
 * Optional: NSIS v3+ (for packaging)
 
 ### Setup
@@ -79,7 +79,7 @@ cpack
 
 * Java SDK 11
 * Android NDK
-* CMake v3.28.1+
+* CMake v4.4.1+
 * Gradle is fetched automatically through gradlew
 
 ## Setup

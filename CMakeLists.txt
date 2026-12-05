@@ -1,4 +1,4 @@
-cmake_minimum_required ( VERSION 3.26 )
+cmake_minimum_required ( VERSION 4.4 )
 
 include ( "cmake/vars.cmake" )
 include ( "cmake/cpp-init.cmake" )

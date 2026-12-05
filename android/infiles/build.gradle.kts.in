@@ -72,7 +72,7 @@ android {
     externalNativeBuild {
         cmake {
             path("@PROJECT_SOURCE_DIR@/bin-android/CMakeLists.txt")
-			version = "3.28.1"
+			version = "4.4.1"
         }
     }
     

@@ -1,5 +1,3 @@
-cmake_minimum_required ( VERSION 3.26 )
-
 configure_file (
 	"${CMAKE_CURRENT_SOURCE_DIR}/resources.rc.in"
 	"${CMAKE_CURRENT_BINARY_DIR}/resources.rc"
